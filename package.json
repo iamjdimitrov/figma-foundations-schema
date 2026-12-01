@@ -34,7 +34,7 @@
     "ajv": "8.20.0"
   },
   "devDependencies": {
-    "@figma/plugin-typings": "1.142.0",
+    "@figma/plugin-typings": "1.143.0",
     "typescript-json-schema": "0.68.0"
   }
 }
